@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AI dan Implementasi AI di Industri Contact Center</title>
+  <style>
+    :root{
+      --accent: #4f46e5; /* indigo */
+      --muted: #6b7280;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --radius: 12px;
+      font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:linear-gradient(180deg,#f8fafc 0%,#ffffff 100%);color:#111827}
+    a{color:inherit}
+
+    /* Header */
+    header{
+      display:flex;align-items:center;justify-content:space-between;padding:1.25rem 1rem;gap:1rem;max-width:1200px;margin:0 auto;
+    }
+    .brand{display:flex;align-items:center;gap:.75rem}
+    .logo{width:48px;height:48px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#06b6d4);display:flex;align-items:center;justify-content:center;color:white;font-weight:700}
+    h1.page-title{font-size:1.25rem;margin:0}
+
+    /* Hero */
+    .hero{max-width:1200px;margin:0 auto;padding:1rem;display:grid;grid-template-columns:1fr 360px;gap:2rem;align-items:center}
+    .hero-card{background:var(--card);padding:1.25rem;border-radius:var(--radius);box-shadow:0 6px 18px rgba(16,24,40,0.06)}
+    .hero h2{margin:0 0 .5rem;font-size:1.5rem}
+    .hero p{margin:0 0 1rem;color:var(--muted)}
+    .cta-row{display:flex;gap:.75rem}
+    .btn{display:inline-flex;align-items:center;gap:.5rem;padding:.6rem .9rem;border-radius:10px;border:0;cursor:pointer;font-weight:600}
+    .btn-primary{background:var(--accent);color:white}
+    .btn-outline{background:transparent;color:var(--accent);border:2px solid rgba(79,70,229,0.12)}
+
+    /* Section features */
+    .features{max-width:1200px;margin:1.5rem auto;padding:1rem}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+    .card{background:var(--card);padding:1rem;border-radius:12px;box-shadow:0 6px 18px rgba(16,24,40,0.04);display:flex;flex-direction:column;gap:.75rem;min-height:220px}
+    .card .media{height:120px;border-radius:8px;display:flex;align-items:center;justify-content:center;background:linear-gradient(180deg,rgba(79,70,229,0.08),rgba(6,182,212,0.03))}
+    .card h3{margin:0;font-size:1.05rem}
+    .card p{margin:0;color:var(--muted);flex:1}
+    .card .card-cta{margin-top:.5rem}
+
+    /* Footer */
+    footer{margin-top:2rem;background:linear-gradient(180deg,#0f172a,#0b1223);color:white;padding:1.25rem}
+    .footer-inner{max-width:1200px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:1rem}
+
+    /* Responsive */
+    @media (max-width:960px){
+      .hero{grid-template-columns:1fr}
+      .grid{grid-template-columns:1fr}
+    }
+    @media (max-width:520px){
+      header{padding:.8rem}
+      .logo{width:40px;height:40px}
+      h1.page-title{font-size:1rem}
+      .hero{padding:.75rem}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <div class="logo">AI</div>
+      <div>
+        <div class="kbd" style="font-size:.85rem;color:var(--muted)">Tentang</div>
+        <h1 class="page-title">AI dan Implementasi AI di Industri Contact Center</h1>
+      </div>
+    </div>
+    <nav style="display:flex;gap:.5rem;align-items:center">
+      <a class="btn btn-outline" href="#examples">Pelajari</a>
+      <a class="btn btn-primary" href="https://wa.me/628129534824" target="_blank">Hubungi Kami</a>
+    </nav>
+  </header>
+
+  <!-- Section 2: Hero / Intro + Image -->
+  <main>
+    <section class="hero-card hero" aria-labelledby="intro-title">
+      <div>
+        <h2 id="intro-title">Penerapan AI di Contact Center</h2>
+        <p>AI membantu contact center meningkatkan efisiensi, mengurangi waktu tunggu, dan memberi pengalaman pelanggan personal.Implementasi AI yang umum dipakai dalam industri contact center salah satunya ialah chatbot,Speech AI, dan Routing Analytics.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#examples">Pelajari Lebih Lanjut</a>
+          <a class="btn btn-outline" href="https://wa.me/628129534824" target="_blank">Hubungi Kami</a>
+        </div>
+      </div>
+
+      <div style="display:flex;align-items:center;justify-content:center">
+        <!-- Simple illustrative SVG -->
+        <svg width="320" height="220" viewBox="0 0 320 220" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ilustrasi AI Contact Center">
+          <rect x="0" y="0" width="320" height="220" rx="12" fill="#ffffff" stroke="#e6e9ef"/>
+          <g transform="translate(24,24)">
+            <rect width="112" height="80" rx="8" fill="#eef2ff"/>
+            <rect x="120" y="0" width="112" height="80" rx="8" fill="#ecfeff"/>
+            <rect y="96" width="208" height="64" rx="8" fill="#fff7ed"/>
+            <text x="12" y="46" font-size="12" fill="#3730a3">Chatbot</text>
+            <text x="132" y="46" font-size="12" fill="#065f46">Speech AI</text>
+            <text x="12" y="140" font-size="12" fill="#92400e">Routing & Analytics</text>
+          </g>
+        </svg>
+      </div>
+    </section>
+
+    <!-- Section 2 continued: Examples -->
+    <section id="examples" class="features" aria-label="Contoh Implementasi AI">
+      <h2 style="margin-top:0;margin-bottom:1rem">Implementasi AI</h2>
+      <div class="grid">
+        <article class="card" aria-labelledby="ex1">
+          <div class="media" aria-hidden="true">
+            <!-- SVG icon -->
+            <svg width="80" height="64" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="24" height="24" rx="4" fill="white"/>
+              <path d="M4 4h16v12H4z" stroke="#4f46e5" stroke-width="1.2"/>
+              <path d="M6 16v2a2 2 0 002 2h8a2 2 0 002-2v-2" stroke="#06b6d4" stroke-width="1.2"/>
+            </svg>
+          </div>
+          <h3 id="ex1">Chatbot & Virtual Assistant</h3>
+          <p>Chatbot berbasis NLP otomatis menjawab pertanyaan umum, menangani order sederhana, dan mengurangi beban agen manusia sehingga fokus pada kasus kompleks.</p>         
+        </article>
+
+        <article class="card" aria-labelledby="ex2">
+          <div class="media" aria-hidden="true">
+            <svg width="80" height="64" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="24" height="24" rx="4" fill="white"/>
+              <circle cx="12" cy="9" r="3" stroke="#065f46" stroke-width="1.2"/>
+              <path d="M5 20c2-4 10-4 14 0" stroke="#4f46e5" stroke-width="1.2"/>
+            </svg>
+          </div>
+          <h3 id="ex2">Speech-to-Text & Voice Bot</h3>
+          <p>Penerapan ASR (automatic speech recognition) memungkinkan transkripsi panggilan real-time untuk analisis sentimen dan automasi respons suara.</p>
+        </article>
+
+        <article class="card" aria-labelledby="ex3">
+          <div class="media" aria-hidden="true">
+            <svg width="80" height="64" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="24" height="24" rx="4" fill="white"/>
+              <path d="M3 6h18" stroke="#92400e" stroke-width="1.2"/>
+              <path d="M6 12h12" stroke="#f97316" stroke-width="1.2"/>
+              <path d="M9 18h6" stroke="#f43f5e" stroke-width="1.2"/>
+            </svg>
+          </div>
+          <h3 id="ex3">Routing Otomatis & Analytics</h3>
+          <p>AI menentukan agen terbaik untuk setiap kasus berdasarkan riwayat, prioritas, dan prediksi hasil, serta menyediakan dashboard analytics untuk pengambilan keputusan.</p>
+         </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-inner">
+      <div>
+        <strong>Kontak</strong>
+        <div style="color:rgba(255,255,255,0.85)">08129534824</div>
+      </div>
+      <div style="text-align:right;color:rgba(255,255,255,0.85)">© <span id="yr"></span> AI Contact Center Solutions</div>
+    </div>
+  </footer>
+
+  <script>
+    // small script: year + smooth scroll for internal links
+    document.getElementById('yr').textContent = new Date().getFullYear();
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click', e=>{
+        const hash = a.getAttribute('href');
+        if(hash.length>1){
+          e.preventDefault();
+          const el = document.querySelector(hash);
+          if(el) el.scrollIntoView({behavior:'smooth',block:'start'});
+        }
+      })
+    })
+  </script>
+</body>
+</html>
